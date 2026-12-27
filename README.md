@@ -17,7 +17,7 @@
 </p>
 
 
-ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ PONY TOWN'S ARTHUR WALTON ! ! thanks @pt-fandom !
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ PONY TOWN'S ARTHUR WALTON ! ! thanks @pt-fandom !
 
 
 
