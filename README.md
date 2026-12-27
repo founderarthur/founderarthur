@@ -15,5 +15,6 @@
 
 
 
-ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ<img width="461" height="241" alt="image" src="https://github.com/user-attachments/assets/af77e916-be2f-49ff-8469-d611af176a33" />
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ<img width="500" height="261" alt="image" src="https://github.com/user-attachments/assets/f0f18bc1-b295-4986-a2e5-b86b4bebd20f" />
+
 
