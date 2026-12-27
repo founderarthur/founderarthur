@@ -12,7 +12,9 @@
 
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ strawpage (soon)ㅤㅤㅤㅤ [atabook](https://arthurwalton.atabook.org/)
 
-ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ<img width="700" height="365" alt="image" src="https://github.com/user-attachments/assets/d36d1961-a6f2-45dd-a77c-bb936b7ecd02" />
+<p align="center">
+  <img src="https://github.com/founderarthur/founderarthur/blob/main/arthur%20aww.png?raw=true" alt="arthut so cute"/>
+</p>
 
 
 
